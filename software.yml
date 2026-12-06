@@ -328,6 +328,20 @@
     - name: Download
       url: https://bun.sh
 
+- slug: svelte
+  name: Svelte
+  aliases: [sveltejs]
+  source: github
+  repository: sveltejs/svelte
+  version_naming: svelte
+  links:
+    - name: docs
+      url: https://svelte.dev/docs/svelte/overview
+    - name: Release notes
+      url: https://github.com/sveltejs/svelte/releases/tag/svelte%40{version}
+    - name: Playground
+      url: https://svelte.dev/playground
+
 - slug: claude-code
   name: Claude Code
   aliases: [claude]

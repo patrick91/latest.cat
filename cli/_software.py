@@ -52,4 +52,9 @@ class Software:
         "bun": re.compile(
             r"^bun-v(?P<major>\d+)\.(?P<minor>\d+)(?:\.(?P<patch>\d+))?$"
         ),
+        # https://github.com/sveltejs/svelte/tags
+        # v3.59.2 up to Svelte 3, svelte@4.0.0 from Svelte 4
+        "svelte": re.compile(
+            r"^(?:v|svelte@)(?P<major>\d+)\.(?P<minor>\d+)(?:\.(?P<patch>\d+))?$"
+        ),
     }
